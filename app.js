@@ -84,7 +84,6 @@ function projectList() {
       name: repo.name.replace(/[-_]/g, ' '),
       color: ['#a78bfa', '#34d399', '#fb7185', '#60a5fa'][i % 4],
       cover: repo.owner && `https://opengraph.githubassets.com/1/${owner}/${repo.name}`,
-      focus: '50% 50%',
       ar: { line: repo.description || '', tags: (repo.topics || []).slice(0, 3) },
       en: { line: repo.description || '', tags: (repo.topics || []).slice(0, 3) },
     }));
@@ -121,7 +120,17 @@ function render() {
     node.querySelector('.spine-name').textContent = p.name;
     node.querySelector('.case-title').textContent = p.name;
     const shot = node.querySelector('.shot');
-    if (p.cover) { shot.src = p.cover; shot.style.setProperty('--focus', p.focus || '50% 30%'); } else shot.remove();
+    const win = node.querySelector('.window');
+    if (p.cover) {
+      // Screenshots are shown whole as a window on a blurred copy of themselves; key art fills the case.
+      shot.src = p.cover;
+      if (p.art === 'full') { cs.classList.add('full-art'); node.querySelector('.frame').remove(); }
+      else {
+        // Tall windows leave room for a two-line title
+        win.addEventListener('load', () => { if (win.naturalHeight > win.naturalWidth * 0.8) node.querySelector('.frame').classList.add('tall'); });
+        win.src = p.cover;
+      }
+    } else { shot.remove(); node.querySelector('.frame').remove(); }
     const logo = node.querySelector('.logo');
     if (p.logo) logo.src = p.logo; else logo.remove();
 

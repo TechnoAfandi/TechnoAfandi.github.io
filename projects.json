@@ -9,7 +9,6 @@
       "name": "Backuper AIO",
       "color": "#ff4f9a",
       "cover": "assets/backuper-cover.webp",
-      "focus": "62% 30%",
       "logo": "assets/backuper-logo.webp",
       "asset": "portable",
       "ar": {
@@ -34,7 +33,6 @@
       "name": "Free Spacer",
       "color": "#22d3ee",
       "cover": "assets/freespacer-cover.webp",
-      "focus": "78% 40%",
       "logo": "assets/freespacer-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -59,7 +57,6 @@
       "name": "Iconer",
       "color": "#f5a524",
       "cover": "assets/iconer-cover.webp",
-      "focus": "50% 50%",
       "logo": "assets/iconer-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -84,7 +81,6 @@
       "name": "Memory Monitor",
       "color": "#2ecc71",
       "cover": "assets/memmon-cover.webp",
-      "focus": "30% 40%",
       "logo": "assets/memmon-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -109,7 +105,6 @@
       "name": "Emulator Presence",
       "color": "#5865f2",
       "cover": "assets/presence-cover.webp",
-      "focus": "55% 30%",
       "logo": "assets/presence-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -134,7 +129,6 @@
       "name": "Techno SwitchHDR",
       "color": "#a855f7",
       "cover": "assets/switchhdr-cover.webp",
-      "focus": "50% 40%",
       "logo": "assets/switchhdr-logo.webp",
       "asset": "setup",
       "ar": {
@@ -152,14 +146,14 @@
           "Cover-art library",
           "Fork"
         ]
-      }
+      },
+      "art": "full"
     },
     {
       "repo": "Vice-Shift",
       "name": "Vice Shift",
       "color": "#ff6ec7",
       "cover": "assets/viceshift-cover.webp",
-      "focus": "40% 30%",
       "logo": "assets/viceshift-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -184,7 +178,6 @@
       "name": "Port Cleaner",
       "color": "#ffd81f",
       "cover": "assets/portcleaner-cover.webp",
-      "focus": "50% 45%",
       "logo": "assets/portcleaner-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -209,7 +202,6 @@
       "name": "Nogoum FM",
       "color": "#e11d48",
       "cover": "assets/nogoum-cover.webp",
-      "focus": "50% 40%",
       "logo": "assets/nogoum-logo.webp",
       "asset": ".zip",
       "ar": {
@@ -227,14 +219,14 @@
           "Live radio",
           "VISE mod"
         ]
-      }
+      },
+      "art": "full"
     },
     {
       "repo": "HWiNFO-SharedMemory",
       "name": "HWiNFO Shared Memory",
       "color": "#14b8a6",
       "cover": "assets/hwinfo-cover.webp",
-      "focus": "50% 0%",
       "logo": "assets/hwinfo-logo.webp",
       "asset": ".exe",
       "ar": {
@@ -259,7 +251,6 @@
       "name": "XeSS MFG",
       "color": "#f97316",
       "cover": "assets/xessmfg-cover.webp",
-      "focus": "50% 30%",
       "logo": "assets/xessmfg-logo.webp",
       "asset": "XeSS-MFG-2",
       "ar": {
