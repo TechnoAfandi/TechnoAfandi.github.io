@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Techno Afandi — Projects</title>
+  <meta name="description" content="Free, open-source Windows apps by Techno Afandi: Backuper AIO, Free Spacer, Iconer and more.">
+  <meta property="og:title" content="Techno Afandi — Projects">
+  <meta property="og:description" content="Free Windows apps for gamers. Open source on GitHub.">
+  <meta property="og:image" content="https://github.technoafandi.com/assets/og.jpg">
+  <meta name="theme-color" content="#17112b">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Unbounded:wght@500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="mark" href="https://technoafandi.com/" aria-label="technoafandi.com">
+      <span class="mark-glyph">TA</span>
+    </a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="ar" lang="ar">عربي</button>
+      <button type="button" data-lang="en" lang="en">English</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="name" aria-label="Techno Afandi">
+        <span class="name-line">Techno</span>
+        <span class="name-line">Afandi</span>
+      </h1>
+      <p class="lede" data-i18n="lede"></p>
+      <p class="sub" data-i18n="sub"></p>
+    </section>
+
+    <section class="shelf-wrap" aria-labelledby="shelf-title">
+      <h2 id="shelf-title" class="visually-hidden" data-i18n="shelf"></h2>
+      <ul class="shelf" id="shelf"></ul>
+      <div class="plank" aria-hidden="true"></div>
+      <p class="status" id="status" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <a href="https://github.com/TechnoAfandi" data-i18n="profile"></a>
+    <a href="https://technoafandi.com/">technoafandi.com</a>
+  </footer>
+
+  <template id="case-tpl">
+    <li class="slot">
+      <a class="case" target="_blank" rel="noopener">
+        <span class="spine"><span class="spine-name"></span></span>
+        <span class="cover">
+          <img class="shot" alt="" loading="lazy">
+          <span class="veil"></span>
+          <img class="logo" alt="" width="64" height="64">
+          <span class="case-title"></span>
+        </span>
+        <span class="sheen"></span>
+      </a>
+      <span class="glow" aria-hidden="true"></span>
+      <div class="info">
+        <p class="line"></p>
+        <ul class="tags"></ul>
+        <p class="meta"></p>
+        <div class="actions">
+          <a class="btn get" rel="noopener"></a>
+          <a class="btn src" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

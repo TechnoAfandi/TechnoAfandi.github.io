@@ -1,0 +1,57 @@
+{
+  "owner": "TechnoAfandi",
+  "hide": ["TechnoAfandi.github.io"],
+  "projects": [
+    {
+      "repo": "Backuper-AIO",
+      "name": "Backuper AIO",
+      "color": "#ff4f9a",
+      "cover": "assets/backuper-cover.webp",
+      "focus": "62% 30%",
+      "logo": "assets/backuper-logo.webp",
+      "asset": "portable",
+      "ar": {
+        "line": "انسخ ملفات حفظ ألعابك وإعدادات جهازك، وارجعها على أي ويندوز.",
+        "tags": ["أكثر من 22,800 لعبة", "محاكيات وكراكات", "نسخ النظام"]
+      },
+      "en": {
+        "line": "Back up your game saves and PC settings, and bring them back on any Windows install.",
+        "tags": ["22,800+ games", "Emulators & cracks", "System backup"]
+      }
+    },
+    {
+      "repo": "Free-Spacer",
+      "name": "Free Spacer",
+      "color": "#22d3ee",
+      "cover": "assets/freespacer-cover.webp",
+      "focus": "78% 40%",
+      "logo": "assets/freespacer-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "اعرف أين ذهبت مساحة القرص، وامسح الملفات الكبيرة والمؤقتة بأمان.",
+        "tags": ["ملفات ومجلدات كبيرة", "منظّف مؤقت", "ملف واحد"]
+      },
+      "en": {
+        "line": "See where your disk space went, and clear big files and junk safely.",
+        "tags": ["Big files & folders", "Junk cleaner", "Single exe"]
+      }
+    },
+    {
+      "repo": "Iconer",
+      "name": "Iconer",
+      "color": "#f5a524",
+      "cover": "assets/iconer-cover.webp",
+      "focus": "50% 50%",
+      "logo": "assets/iconer-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "حوّل مجلدات ألعابك إلى أيقونات اللعبة نفسها بضغطة واحدة.",
+        "tags": ["SteamGridDB", "تطبيق جماعي", "محمول"]
+      },
+      "en": {
+        "line": "Turn your game folders into icons of the games themselves, in one click.",
+        "tags": ["SteamGridDB", "Batch apply", "Portable"]
+      }
+    }
+  ]
+}
