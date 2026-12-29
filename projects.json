@@ -1,6 +1,8 @@
 {
   "owner": "TechnoAfandi",
-  "hide": ["TechnoAfandi.github.io"],
+  "hide": [
+    "TechnoAfandi.github.io"
+  ],
   "projects": [
     {
       "repo": "Backuper-AIO",
@@ -12,11 +14,19 @@
       "asset": "portable",
       "ar": {
         "line": "انسخ ملفات حفظ ألعابك وإعدادات جهازك، وارجعها على أي ويندوز.",
-        "tags": ["أكثر من 22,800 لعبة", "محاكيات وكراكات", "نسخ النظام"]
+        "tags": [
+          "أكثر من 22,800 لعبة",
+          "محاكيات وكراكات",
+          "نسخ النظام"
+        ]
       },
       "en": {
         "line": "Back up your game saves and PC settings, and bring them back on any Windows install.",
-        "tags": ["22,800+ games", "Emulators & cracks", "System backup"]
+        "tags": [
+          "22,800+ games",
+          "Emulators & cracks",
+          "System backup"
+        ]
       }
     },
     {
@@ -29,11 +39,19 @@
       "asset": ".exe",
       "ar": {
         "line": "اعرف أين ذهبت مساحة القرص، وامسح الملفات الكبيرة والمؤقتة بأمان.",
-        "tags": ["ملفات ومجلدات كبيرة", "منظّف مؤقت", "ملف واحد"]
+        "tags": [
+          "ملفات ومجلدات كبيرة",
+          "منظّف مؤقت",
+          "ملف واحد"
+        ]
       },
       "en": {
         "line": "See where your disk space went, and clear big files and junk safely.",
-        "tags": ["Big files & folders", "Junk cleaner", "Single exe"]
+        "tags": [
+          "Big files & folders",
+          "Junk cleaner",
+          "Single exe"
+        ]
       }
     },
     {
@@ -46,11 +64,169 @@
       "asset": ".exe",
       "ar": {
         "line": "حوّل مجلدات ألعابك إلى أيقونات اللعبة نفسها بضغطة واحدة.",
-        "tags": ["SteamGridDB", "تطبيق جماعي", "محمول"]
+        "tags": [
+          "SteamGridDB",
+          "تطبيق جماعي",
+          "محمول"
+        ]
       },
       "en": {
         "line": "Turn your game folders into icons of the games themselves, in one click.",
-        "tags": ["SteamGridDB", "Batch apply", "Portable"]
+        "tags": [
+          "SteamGridDB",
+          "Batch apply",
+          "Portable"
+        ]
+      }
+    },
+    {
+      "repo": "Memory-Monitor",
+      "name": "Memory Monitor",
+      "color": "#2ecc71",
+      "cover": "assets/memmon-cover.webp",
+      "focus": "30% 40%",
+      "logo": "assets/memmon-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "اعرف أي برنامج ياكل الرامات والذاكرة الافتراضية، لحظة بلحظة.",
+        "tags": [
+          "رامات وذاكرة افتراضية",
+          "رسم بياني",
+          "ملف واحد"
+        ]
+      },
+      "en": {
+        "line": "See which apps are eating your RAM and virtual memory, live.",
+        "tags": [
+          "RAM & commit",
+          "History graph",
+          "Single exe"
+        ]
+      }
+    },
+    {
+      "repo": "Emulator-Presence",
+      "name": "Emulator Presence",
+      "color": "#5865f2",
+      "cover": "assets/presence-cover.webp",
+      "focus": "55% 30%",
+      "logo": "assets/presence-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "اللعبة التي تلعبها على المحاكي تظهر في حالة ديسكورد تلقائيًا، بغلافها.",
+        "tags": [
+          "Discord",
+          "أغلفة تلقائية",
+          "بدون توكن"
+        ]
+      },
+      "en": {
+        "line": "The game you're playing on an emulator shows up in your Discord status, cover and all.",
+        "tags": [
+          "Discord",
+          "Auto cover art",
+          "No token"
+        ]
+      }
+    },
+    {
+      "repo": "Techno-SwitchHDR",
+      "name": "Techno SwitchHDR",
+      "color": "#a855f7",
+      "cover": "assets/switchhdr-cover.webp",
+      "focus": "50% 40%",
+      "logo": "assets/switchhdr-logo.webp",
+      "asset": "setup",
+      "ar": {
+        "line": "يشغّل HDR مع الألعاب التي تدعمه، ويطفيه أول ما تقفل اللعبة.",
+        "tags": [
+          "HDR تلقائي",
+          "مكتبة بالأغلفة",
+          "Fork"
+        ]
+      },
+      "en": {
+        "line": "Turns Windows HDR on for games that support it, and off again when they close.",
+        "tags": [
+          "Auto HDR",
+          "Cover-art library",
+          "Fork"
+        ]
+      }
+    },
+    {
+      "repo": "Vice-Shift",
+      "name": "Vice Shift",
+      "color": "#ff6ec7",
+      "cover": "assets/viceshift-cover.webp",
+      "focus": "40% 30%",
+      "logo": "assets/viceshift-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "شغّل GTA VI من الهارد، وانقل الملفات التي تسبب التهنيج فقط إلى SSD.",
+        "tags": [
+          "GTA VI",
+          "80 جيجا SSD",
+          "تراجع سهل"
+        ]
+      },
+      "en": {
+        "line": "Play GTA VI from a hard drive and move only the files that cause freezes to an SSD.",
+        "tags": [
+          "GTA VI",
+          "80 GB on SSD",
+          "Easy undo"
+        ]
+      }
+    },
+    {
+      "repo": "Port-Cleaner",
+      "name": "Port Cleaner",
+      "color": "#ffd81f",
+      "cover": "assets/portcleaner-cover.webp",
+      "focus": "50% 45%",
+      "logo": "assets/portcleaner-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "نظّف كاش ومخلفات launchers لعبة GTA VI، وملفات الحفظ في أمان.",
+        "tags": [
+          "GTA VI",
+          "حفظ آمن",
+          "5 ميجا"
+        ]
+      },
+      "en": {
+        "line": "Clear the caches and leftovers GTA VI launchers leave behind, with your saves kept safe.",
+        "tags": [
+          "GTA VI",
+          "Saves kept safe",
+          "5 MB"
+        ]
+      }
+    },
+    {
+      "repo": "NogoumFM-GTA-VI",
+      "name": "Nogoum FM",
+      "color": "#e11d48",
+      "cover": "assets/nogoum-cover.webp",
+      "focus": "50% 40%",
+      "logo": "assets/nogoum-logo.webp",
+      "asset": ".zip",
+      "ar": {
+        "line": "اسمع نجوم إف إم بث مباشر من راديو العربية في GTA VI.",
+        "tags": [
+          "GTA VI",
+          "بث مباشر",
+          "مود VISE"
+        ]
+      },
+      "en": {
+        "line": "Listen to Cairo's Nogoum FM live on your car radio in GTA VI.",
+        "tags": [
+          "GTA VI",
+          "Live radio",
+          "VISE mod"
+        ]
       }
     }
   ]
