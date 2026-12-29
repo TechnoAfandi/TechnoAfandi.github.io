@@ -49,7 +49,7 @@ function setLang(lang) {
 }
 
 async function getJSON(url) {
-  const r = await fetch(url, { headers: { Accept: 'application/vnd.github+json' } });
+  const r = await fetch(url, { headers: { Accept: 'application/vnd.github+json' }, cache: url.startsWith('http') ? 'default' : 'no-cache' });
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.json();
 }
