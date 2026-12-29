@@ -228,6 +228,56 @@
           "VISE mod"
         ]
       }
+    },
+    {
+      "repo": "HWiNFO-SharedMemory",
+      "name": "HWiNFO Shared Memory",
+      "color": "#14b8a6",
+      "cover": "assets/hwinfo-cover.webp",
+      "focus": "50% 0%",
+      "logo": "assets/hwinfo-logo.webp",
+      "asset": ".exe",
+      "ar": {
+        "line": "خلّي Shared Memory في HWiNFO شغّالة على طول، بتجديد وتحديث تلقائي.",
+        "tags": [
+          "HWiNFO",
+          "تجديد تلقائي",
+          "ويندوز"
+        ]
+      },
+      "en": {
+        "line": "Keeps HWiNFO's Shared Memory on for good, with auto-renew and auto-update.",
+        "tags": [
+          "HWiNFO",
+          "Auto-renew",
+          "Windows"
+        ]
+      }
+    },
+    {
+      "repo": "XeSS-MFG",
+      "name": "XeSS MFG",
+      "color": "#f97316",
+      "cover": "assets/xessmfg-cover.webp",
+      "focus": "50% 30%",
+      "logo": "assets/xessmfg-logo.webp",
+      "asset": "XeSS-MFG-2",
+      "ar": {
+        "line": "XeSS Frame Generation لحد 4x على كروت RTX في ألعاب وبورتات الكمبيوتر.",
+        "tags": [
+          "4x فريمات",
+          "OptiScaler",
+          "RTX"
+        ]
+      },
+      "en": {
+        "line": "Intel XeSS frame generation up to 4x on RTX cards in PC games and ports.",
+        "tags": [
+          "4x frames",
+          "OptiScaler",
+          "RTX"
+        ]
+      }
     }
   ]
 }
